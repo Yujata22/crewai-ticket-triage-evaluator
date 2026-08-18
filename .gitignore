@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime-generated data
+data/live/*
+!data/live/.gitkeep
+
+data/results/*
+!data/results/.gitkeep
+
+# Editors
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
